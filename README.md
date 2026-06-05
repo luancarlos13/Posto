@@ -34,6 +34,6 @@ O principal objetivo do projeto é demonstrar, de forma prática, a criação de
 
 ## 🖇️ Links
 
-Repositório: 
+Repositório: https://github.com/luancarlos13/Posto
 
-Deploy do Projeto: 
+Deploy do Projeto: https://luancarlos13.github.io/Posto/
